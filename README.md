@@ -19,8 +19,10 @@ Clasifica archivos de una carpeta desordenada en subcarpetas según su tipo
 **Librerías:** os, shutil
 
 ### 3. Generador de facturas en PDF (`generador_facturas.py`)
+Versión con ventana visual del automatizador de Excel. 
 Genera facturas profesionales en PDF de forma interactiva, pidiendo cliente y 
-productos por consola. Reconoce números escritos en palabras (ej: "dos" = 2).
+productos por consola y el precio de estos.
+Reconoce números sin puntos ni guión
 **Librerías:** fpdf2
 
 ### 4. Verificador de contraseñas seguras (`verificador_contraseñas.py`)
